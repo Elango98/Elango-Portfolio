@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Elango M – Software Developer</title>
+<title>Elango Portfolio</title>
 <meta name="claude:search" content="Dark charcoal and coral single-page developer portfolio for Elango M, a software developer. Giant hero headline, ghost section titles, skill bars, project cards, internship timeline and a coral contact section. Similar to a graphic designer portfolio template restyled for a coder.">
 <meta name="description" content="Elango M – Software Developer. Python, React.js, web development and AI/ML.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -51,12 +51,13 @@ svg.i{width:1.15em;height:1.15em;stroke:currentColor;fill:none;stroke-width:2;st
 .hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(60% 60% at 80% 40%,rgba(232,102,74,.13),transparent),var(--bg)}
 .wm{position:absolute;right:-6%;top:50%;font-weight:800;font-size:clamp(8rem,24vw,22rem);color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.06);transform:translateY(-50%) rotate(-18deg);white-space:nowrap;pointer-events:none;user-select:none}
 .hero .w{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:center;width:100%;padding-top:90px;padding-bottom:50px}
-.im{font-weight:700;font-size:clamp(2rem,6vw,4.4rem);color:#4a4a4e;line-height:1;margin:0}
-h1{font-weight:800;font-size:clamp(2.7rem,8.4vw,6.8rem);line-height:.98;margin:0;letter-spacing:-.02em}
+.im{font-weight:500;font-size:clamp(.74rem,2.5vw,1.05rem);letter-spacing:.16em;text-transform:uppercase;color:#fff;white-space:nowrap;margin:0 0 14px;display:flex;align-items:center;gap:14px}.im::before{content:"";width:44px;height:2px;background:var(--c);flex:none}
+h1{font-weight:800;font-size:clamp(3rem,10.5vw,6.2rem);line-height:1;margin:0;letter-spacing:-.02em;color:#fff;white-space:nowrap}
 h1 span{display:block;overflow:hidden}h1 span i{display:block;font-style:normal;transform:translateY(105%);animation:up 1s cubic-bezier(.2,.8,.2,1) forwards .9s}
 h1 span:nth-child(2) i{animation-delay:1.05s}
 h1 b{color:var(--c)}
 @keyframes up{to{transform:none}}
+.rl{font-weight:500;font-size:clamp(.95rem,2.8vw,1.45rem);letter-spacing:.16em;text-transform:uppercase;color:#fff;white-space:nowrap;margin:12px 0 0}
 .tag{font-size:1.15rem;margin:22px 0 4px;max-width:36ch}
 .type{color:var(--c2);font-weight:500;min-height:1.8em}
 .type::after{content:"";display:inline-block;width:2px;height:1.1em;background:var(--c2);margin-left:4px;vertical-align:-3px;animation:bl 1s steps(1) infinite}
@@ -187,7 +188,7 @@ footer{background:#161617;padding:56px 0 30px}
 <header id="hd"><div class="w bar">
  <a class="logo" href="#home">ELANGO<span>.DEV</span></a>
  <nav id="nav" aria-label="Main"></nav>
- <a class="btn pri sm mag" href="#contact">Connect</a>
+ <a class="btn pri sm mag" href="#contact">Hire me</a>
  <button id="burger" aria-label="Open menu"></button>
 </div></header>
 
@@ -197,9 +198,10 @@ footer{background:#161617;padding:56px 0 30px}
  <div class="wm" aria-hidden="true">DEVELOPER</div>
  <div class="w">
   <div>
-   <p class="im">I'm a</p>
-   <h1><span><i>SOFTWARE</i></span><span><i>DEVELOPER<b>.</b></i></span></h1>
-   <p class="tag">Hi, I'm Elango M. Building Creative Digital Experiences Through Code.</p>
+   <p class="im">Hello, I'm</p>
+   <h1><span><i>ELANGO M<b>.</b></i></span></h1>
+   <p class="rl">Software Developer</p>
+   <p class="tag">Building Creative Digital Experiences Through Code.</p>
    <div class="type" id="type"></div>
    <p class="desc">I'm Elango, a passionate Software Developer interested in building modern web applications, solving problems, and exploring emerging technologies.</p>
    <div class="cta"><a class="btn pri mag" href="#projects">Explore my work <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn mag" href="#contact">Contact me</a></div>
@@ -226,7 +228,7 @@ footer{background:#161617;padding:56px 0 30px}
 
 <!-- SKILLS -->
 <section class="s" id="skills"><div class="w">
- <div class="st rv"><h2 data-g="Skills">Skills</h2><p>Languages and tools I build with. Skill levels are set in the CONFIG block of the script.</p></div>
+ <div class="st rv"><h2 data-g="Skills">Skills</h2><p>A collection of languages and tools I use to learn, experiment, and build amazing things.</p></div>
  <div class="sg rv" id="sg"></div>
  <div class="av rv">I'm open to internships and <b>junior developer roles!</b></div>
 </div></section>
@@ -251,7 +253,7 @@ footer{background:#161617;padding:56px 0 30px}
 
 <!-- CONTACT -->
 <section class="s" id="contact"><div class="w">
- <div class="st rv"><h2 data-g="Contact">Let's Connect</h2><p>Have an idea, opportunity, or project in mind? Let's connect and create something amazing together.</p></div>
+ <div class="st rv"><h2 data-g="Contact">Let's Connect</h2><p>Let's share ideas, explore opportunities, and build something meaningful together.</p></div>
  <div class="cg">
   <div id="cc" class="rv"></div>
   <form id="form" class="rv" style="--d:.15s" novalidate>
@@ -359,7 +361,7 @@ if(fine&&!reduce){
  $$(".tilt").forEach(c=>{c.addEventListener("pointermove",e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transition="box-shadow .4s";c.style.transform=`perspective(900px) rotateY(${x*8}deg) rotateX(${-y*8}deg) translateY(-6px)`});c.addEventListener("pointerleave",()=>{c.style.transition="";c.style.transform=""})});
 }
 /* typing */
-(function(){const w=["Python Developer","Frontend Developer","React.js Developer","Technology Enthusiast"],el=$("#type");
+(function(){const w=["Python Developer","Frontend Developer","React.js Developer","AI Enthusiast"],el=$("#type");
  if(reduce){el.textContent=w.join(" | ");return}
  let i=0,j=0,d=false;(function t(){const s=w[i];el.textContent=s.slice(0,j);
   if(!d&&j===s.length){d=true;return setTimeout(t,1500)}
